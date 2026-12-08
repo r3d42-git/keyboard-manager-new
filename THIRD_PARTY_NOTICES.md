@@ -4,7 +4,7 @@
 
 Keyboard Manager uses [ZIPFoundation](https://github.com/weichsel/ZIPFoundation) for secure ZIP processing. ZIPFoundation is licensed under the MIT License.
 
-Copyright (c) 2017-2025 Thomas Zoechling (https://www.peakstep.com)
+Copyright (c) 2017-2026 Thomas Zoechling (https://www.peakstep.com)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
