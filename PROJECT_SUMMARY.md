@@ -1,5 +1,13 @@
 # Keyboard Manager V2 – Projektübersicht
 
+## Release 1.2.1 · 8. Dezember 2026
+
+Version 1.2.1 (Build 5) aktualisiert ZIPFoundation auf 0.9.21. Der annotierte Tag `v1.2.1` verweist auf `f3712bc9188070bb0c3e96e951adcb613ba7db79`. [Release und Prüfsummendatei](https://github.com/r3d42-git/keyboard-manager-new/releases/tag/v1.2.1)
+
+- Alle 86 Unit- und Integrationstests sowie alle 13 UI-Tests bestanden lokal. Die GitHub-CI für den Releasecommit war erfolgreich. Der Tag-Workflow übersprang die CI-Veröffentlichung. Das lokal notarisierte DMG und die SHA-256-Datei wurden gemeinsam veröffentlicht. [Commit-CI](https://github.com/r3d42-git/keyboard-manager-new/actions/runs/48152515184) · [Tag-Workflow](https://github.com/r3d42-git/keyboard-manager-new/actions/runs/48152882997)
+- Apple akzeptierte die App unter `40c940d5-5203-43bb-afc2-d4cafd4e4cb2` und das DMG unter `0b297f47-345b-4d3d-a07c-997903deb050`. Am öffentlichen Download wurden die Developer-ID-Signaturen, beide angehefteten Tickets, Gatekeeper, beide Architekturen und die Lizenzdateien im App-Bundle geprüft. Die App läuft ab macOS 14 und trägt die Bundle-ID `de.r3d42.KeyboardManagerV2`. Ein Start auf einem zweiten Mac wurde nicht geprüft.
+- Der öffentliche Installer ist bytegleich mit dem lokal geprüften DMG. Seine SHA-256 stimmt mit der veröffentlichten Prüfsummendatei und dem GitHub-Digest überein. SHA-256 `bb55b46028ff8dde3ec0f56dec2f4d7d7c1655e0c3ce3d30f23361248940bdb6`. [Keyboard-Manager-1.2.1-universal.dmg](https://github.com/r3d42-git/keyboard-manager-new/releases/download/v1.2.1/Keyboard-Manager-1.2.1-universal.dmg)
+
 ## Release 1.2.0 · 20. November 2026
 
 Version 1.2.0 (Build 4) führt die Keyboard-Galerie als Startansicht ein. Spaltensortierung, verknüpfte Komponentendetails und die Wiederherstellung nativer ZIP-Backups sind in der Bedienungsanleitung beschrieben. [Release](https://github.com/r3d42-git/keyboard-manager-new/releases/tag/v1.2.0) · [Bedienungsanleitung](documentation/Keyboard_Manager_V2_Fachliche_Beschreibung.md)
